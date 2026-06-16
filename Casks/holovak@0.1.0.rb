@@ -1,6 +1,6 @@
 cask "holovak@0.1.0" do
   version "0.1.0"
-  sha256 "837f5e5435504b4e381b9865a88a22503a10734591ecea327c24deab3c018709"
+  sha256 "0195ee01fc08321f874ebc5d853835d9f20c1f3719a9eada1d77feabbd1b47cb"
 
   url "https://github.com/barseghyanartur/holovak/releases/download/0.1.0/Holovak.dmg"
   name "Holovak"
